@@ -1,0 +1,96 @@
+backend:
+  name: github
+  repo: maitresspirituelsazeke-bit/site-maitre-azeke
+  branch: main
+
+locale: fr
+site_url: https://maitreazeke.com
+display_url: https://maitreazeke.com
+
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: contenu
+    label: Contenu du site
+    files:
+      - name: site
+        label: Textes et photos du site
+        file: content/site.json
+        fields:
+          - label: Page d'accueil
+            name: accueil
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Petite ligne au-dessus du titre, name: label, widget: string }
+              - { label: Grand titre, name: titre, widget: text }
+              - { label: Phrase sous le titre, name: texte, widget: text }
+
+          - label: Comment ça se passe (étapes)
+            name: etapes
+            widget: list
+            collapsed: true
+            summary: "{{fields.titre}}"
+            min: 2
+            max: 5
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - { label: Texte, name: texte, widget: text }
+
+          - label: Services
+            name: services
+            widget: list
+            collapsed: true
+            summary: "{{fields.titre}}"
+            min: 1
+            max: 9
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - { label: Description, name: texte, widget: text, hint: "Décrivez le service sans promettre de résultat." }
+              - label: Photo
+                name: image
+                widget: image
+                hint: "Avant l'envoi, réduisez la photo sur squoosh.app (largeur 600 px, moins de 100 Ko), sinon le site devient lent."
+
+          - label: À propos
+            name: apropos
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Phrase de bienvenue, name: intro, widget: text }
+              - label: Photo
+                name: photo
+                widget: image
+                hint: "Réduisez la photo sur squoosh.app (largeur 900 px, moins de 300 Ko) avant l'envoi."
+              - { label: Légende sous la photo, name: legende, widget: string }
+              - { label: Premier paragraphe, name: paragraphe1, widget: text }
+              - { label: Deuxième paragraphe, name: paragraphe2, widget: text }
+              - { label: Notre mission, name: mission, widget: text }
+              - label: Nos valeurs
+                name: valeurs
+                widget: list
+                summary: "{{fields.titre}}"
+                min: 2
+                max: 6
+                fields:
+                  - { label: Titre, name: titre, widget: string }
+                  - { label: Texte, name: texte, widget: text }
+
+          - label: Contact
+            name: contact
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Phrase d'introduction, name: intro, widget: text }
+              - label: Numéro WhatsApp et téléphone
+                name: telephone
+                widget: string
+                hint: "Chiffres uniquement, avec l'indicatif du pays, sans + ni espaces. Exemple : 2290155956902"
+                pattern: ['^[0-9]{8,15}$', "Chiffres uniquement, entre 8 et 15 chiffres, sans + ni espaces."]
+              - label: Adresse e-mail
+                name: email
+                widget: string
+                pattern: ['^[^\s@]+@[^\s@]+\.[^\s@]+$', "Entrez une adresse e-mail valide."]
+              - { label: Localisation (pays ou ville), name: localisation, widget: string }
+              - { label: Début du message WhatsApp, name: message_whatsapp, widget: string, hint: "Exemple : Bonjour Maître Azéké" }

@@ -21,7 +21,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@800&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="images/fond-accueil.jpg" fetchpriority="high">
   <link rel="canonical" href="https://maitreazeke.com/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -389,7 +388,15 @@
     window.addEventListener("hashchange", afficher);
     afficher();
 
-        document.getElementById("envoyer").addEventListener("click", function () {
+        function contact() {
+      return window.SITE_CONTACT || {
+        tel: "2290155956902",
+        email: "maitresspirituelsazeke@gmail.com",
+        message: "Bonjour Maître Azéké"
+      };
+    }
+
+    document.getElementById("envoyer").addEventListener("click", function () {
       const nom = document.getElementById("nom").value.trim();
       const message = document.getElementById("message").value.trim();
 
@@ -398,12 +405,13 @@
         return;
       }
 
-      const texte = "Bonjour Maître Azéké, je suis " + nom + ". " + message;
-      const lien = "https://wa.me/2290155956902?text=" + encodeURIComponent(texte);
+      const c = contact();
+      const texte = c.message + ", je suis " + nom + ". " + message;
+      const lien = "https://wa.me/" + c.tel + "?text=" + encodeURIComponent(texte);
       window.open(lien, "_blank");
     });
 
-        document.getElementById("envoyer-mail").addEventListener("click", function () {
+    document.getElementById("envoyer-mail").addEventListener("click", function () {
       const nom = document.getElementById("nom").value.trim();
       const message = document.getElementById("message").value.trim();
 
@@ -412,12 +420,14 @@
         return;
       }
 
+      const c = contact();
       const sujet = "Demande de consultation - " + nom;
-      const corps = "Bonjour Maître Azéké,\n\nJe suis " + nom + ".\n\n" + message;
-      window.location.href = "mailto:ton-adresse@gmail.com?subject=" +
+      const corps = c.message + ",\n\nJe suis " + nom + ".\n\n" + message;
+      window.location.href = "mailto:" + c.email + "?subject=" +
         encodeURIComponent(sujet) + "&body=" + encodeURIComponent(corps);
     });
   </script>
+  <script src="cms-contenu.js" defer></script>
 
 </body>
 </html>

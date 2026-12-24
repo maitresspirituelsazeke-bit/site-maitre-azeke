@@ -1,0 +1,41 @@
+{
+  "accueil": {
+    "label": "VOYANT MÉDIUM · ACCOMPAGNEMENT SPIRITUEL",
+    "titre": "Un espace d'écoute, de sagesse et d'accompagnement spirituel",
+    "texte": "Avancez sereinement sur votre chemin, avec bienveillance et respect."
+  },
+  "etapes": [
+    { "titre": "Vous nous écrivez", "texte": "Décrivez votre situation par WhatsApp, par téléphone ou par e-mail." },
+    { "titre": "Nous échangeons", "texte": "Maître Azéké vous écoute, vous explique la démarche et vous annonce le tarif avant tout engagement." },
+    { "titre": "L'accompagnement", "texte": "Selon votre situation : un échange, ou une rencontre en présentiel." }
+  ],
+  "services": [
+    { "titre": "Amour et relations", "texte": "Y voir plus clair dans votre vie de couple et vos relations.", "image": "/images/amour.jpg" },
+    { "titre": "Carrière et projets", "texte": "Un éclairage sur vos projets et votre parcours.", "image": "/images/carriere.jpg" },
+    { "titre": "Décisions importantes", "texte": "Une guidance bienveillante avant de choisir.", "image": "/images/decisions.jpg" },
+    { "titre": "Sérénité intérieure", "texte": "Retrouver le calme et l'équilibre.", "image": "/images/serenite.jpg" },
+    { "titre": "Protection et bien-être spirituel", "texte": "Prières et pratiques traditionnelles pour vous sentir apaisé et en sécurité.", "image": "/images/protection.jpg" },
+    { "titre": "Voyance et consultations", "texte": "Un échange personnalisé pour éclairer vos questions.", "image": "/images/voyance.jpg" }
+  ],
+  "apropos": {
+    "intro": "Bienvenue dans un espace dédié à l'écoute, à la sagesse et à l'accompagnement spirituel.",
+    "photo": "/images/apropos.jpg",
+    "legende": "Sagesse • Tradition • Bienveillance",
+    "paragraphe1": "Maître Azéké propose un espace d'écoute et d'accompagnement spirituel, pour toute personne qui souhaite prendre du recul sur sa situation.",
+    "paragraphe2": "Inspiré par les traditions spirituelles africaines, son approche accorde une place importante au respect des croyances, à la transmission culturelle, à la bienveillance et à la recherche de paix intérieure.",
+    "mission": "Offrir un espace d'écoute et de conseils permettant à chacun de prendre du recul, de mieux réfléchir à ses choix et d'avancer avec davantage de confiance et de sérénité.",
+    "valeurs": [
+      { "titre": "Écoute", "texte": "Chaque situation est entendue avec attention." },
+      { "titre": "Respect", "texte": "Vos croyances et votre intimité sont respectées." },
+      { "titre": "Bienveillance", "texte": "Un accompagnement sans jugement." },
+      { "titre": "Équilibre", "texte": "La recherche d'une vie plus sereine." }
+    ]
+  },
+  "contact": {
+    "intro": "Décrivez votre situation : Maître Azéké vous répond personnellement.",
+    "telephone": "2290155956902",
+    "email": "maitresspirituelsazeke@gmail.com",
+    "localisation": "Bénin",
+    "message_whatsapp": "Bonjour Maître Azéké"
+  }
+}
